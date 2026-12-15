@@ -8,7 +8,8 @@ import {
   SystemStatus
 } from '../types';
 
-const API_BASE = '/api/v1';
+const API_BASE = 'https://digital-twin-backend-vrkm.onrender.com/api/v1';
+const ML_API_BASE = 'https://digital-twin-4t9r.onrender.com';
 
 async function fetchJson<T>(url: string, options?: RequestInit): Promise<T> {
   const res = await fetch(url, options);
